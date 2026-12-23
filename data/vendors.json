@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "type": "food truck",
+    "name": "Falcon Tacos",
+    "location": "Engineering Quad",
+    "status": "Open",
+    "eta": "10-15 min",
+    "rating": 4.8,
+    "image": "truck-tacos",
+    "menu": [
+      {
+        "id": 101,
+        "name": "Birria Taco Box",
+        "price": 9.5,
+        "category": "Tacos",
+        "available": true
+      },
+      {
+        "id": 102,
+        "name": "Veggie Street Tacos",
+        "price": 7.25,
+        "category": "Tacos",
+        "available": true
+      },
+      {
+        "id": 103,
+        "name": "Horchata Cold Cup",
+        "price": 3.5,
+        "category": "Drinks",
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "type": "food truck",
+    "name": "Campus Curry Cart",
+    "location": "Library Lawn",
+    "status": "Open",
+    "eta": "12-18 min",
+    "rating": 4.7,
+    "image": "truck-curry",
+    "menu": [
+      {
+        "id": 201,
+        "name": "Butter Chicken Bowl",
+        "price": 10.75,
+        "category": "Bowls",
+        "available": true
+      },
+      {
+        "id": 202,
+        "name": "Chana Masala Bowl",
+        "price": 8.95,
+        "category": "Bowls",
+        "available": true
+      },
+      {
+        "id": 203,
+        "name": "Mango Lassi",
+        "price": 4.25,
+        "category": "Drinks",
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "type": "restaurant",
+    "name": "North Hall Deli",
+    "location": "Student Union",
+    "status": "Busy",
+    "eta": "20-25 min",
+    "rating": 4.5,
+    "image": "restaurant-deli",
+    "menu": [
+      {
+        "id": 301,
+        "name": "Turkey Avocado Club",
+        "price": 8.75,
+        "category": "Sandwiches",
+        "available": true
+      },
+      {
+        "id": 302,
+        "name": "Caprese Panini",
+        "price": 8.25,
+        "category": "Sandwiches",
+        "available": true
+      },
+      {
+        "id": 303,
+        "name": "Tomato Soup Cup",
+        "price": 4.5,
+        "category": "Sides",
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "type": "restaurant",
+    "name": "Green Lab Kitchen",
+    "location": "Science Building",
+    "status": "Open",
+    "eta": "8-12 min",
+    "rating": 4.9,
+    "image": "restaurant-green",
+    "menu": [
+      {
+        "id": 401,
+        "name": "Protein Power Salad",
+        "price": 9.95,
+        "category": "Salads",
+        "available": true
+      },
+      {
+        "id": 402,
+        "name": "Teriyaki Tofu Bowl",
+        "price": 10.25,
+        "category": "Bowls",
+        "available": true
+      },
+      {
+        "id": 403,
+        "name": "Cold Brew Tea",
+        "price": 3.25,
+        "category": "Drinks",
+        "available": true
+      }
+    ]
+  }
+]

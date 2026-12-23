@@ -1,0 +1,1 @@
+<section class="auth-panel reveal"><h1>Create account</h1><p>Sign up for faster campus pickup ordering.</p><form method="post" class="form"><label>Full name<input name="name" required></label><label>University email<input name="email" type="email" required></label><label>Password<input name="password" type="password" required></label><button>Sign up</button></form></section>

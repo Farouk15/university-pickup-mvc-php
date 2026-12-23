@@ -1,0 +1,1 @@
+<section class="auth-panel success reveal"><p class="eyebrow">Order confirmed</p><h1><?= htmlspecialchars($order['number']) ?></h1><p>Your pickup time is <?= htmlspecialchars($order['pickup']) ?>. We’ll show your order as ready when the vendor finishes preparing it.</p><a class="button" href="?route=home">Back home</a></section>
